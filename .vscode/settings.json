@@ -1,0 +1,19 @@
+{
+  "java.project.referencedLibraries": [
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.web.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.swing.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.media.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.graphics.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.fxml.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.controls.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\jfx.incubator.input.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx-swt.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\jdk.jsobject.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\javafx.base.jar",
+    "c:\\Users\\thako\\Downloads\\openjfx-26_windows-x64_bin-sdk\\javafx-sdk-26\\lib\\jfx.incubator.richtext.jar",
+    "Iib/mssql-jdbc-13.6.0.jre11.jar"
+  ],
+  "java.project.sourcePaths": [
+    "src"
+  ]
+}

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity"
+            maxWidth="-Infinity"
+            minHeight="-Infinity"
+            minWidth="-Infinity"
+            prefHeight="400.0"
+            prefWidth="600.0"
+            xmlns="http://javafx.com/javafx/25"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Bank.OpenAccountController">
+
+   <children>
+
+      <Label layoutX="12.0"
+             layoutY="14.0"
+             text="Open Account" />
+
+      <Label layoutX="40.0"
+             layoutY="65.0"
+             text="Customer ID" />
+
+      <Label layoutX="50.0"
+             layoutY="109.0"
+             text="First Name" />
+
+      <Label layoutX="50.0"
+             layoutY="155.0"
+             text="Last Name" />
+
+      <Label layoutX="51.0"
+             layoutY="200.0"
+             text="Address" />
+
+      <Label layoutX="48.0"
+             layoutY="240.0"
+             text="Phone Number" />
+
+      <Label layoutX="59.0"
+             layoutY="280.0"
+             text="Email" />
+
+      <Label layoutX="59.0"
+             layoutY="315.0"
+             text="Account Type" />
+
+      <TextField fx:id="txtCustomerID"
+                 layoutX="161.0"
+                 layoutY="61.0"
+                 promptText="Enter Customer ID" />
+
+      <TextField fx:id="txtFirstName"
+                 layoutX="161.0"
+                 layoutY="105.0"
+                 promptText="Enter First Name" />
+
+      <TextField fx:id="txtLastName"
+                 layoutX="162.0"
+                 layoutY="151.0"
+                 promptText="Enter Last Name" />
+
+      <TextField fx:id="txtAddress"
+                 layoutX="161.0"
+                 layoutY="196.0"
+                 promptText="Enter Address" />
+
+      <TextField fx:id="txtPhone"
+                 layoutX="163.0"
+                 layoutY="236.0"
+                 promptText="Enter Phone Number" />
+
+      <TextField fx:id="txtEmail"
+                 layoutX="164.0"
+                 layoutY="276.0"
+                 promptText="Enter Email" />
+
+      <ComboBox fx:id="cmbAccountType"
+                layoutX="154.0"
+                layoutY="310.0"
+                prefHeight="26.0"
+                prefWidth="162.0"
+                promptText="Select Account Type" />
+
+      <Button fx:id="btnCreate"
+              layoutX="399.0"
+              layoutY="61.0"
+              mnemonicParsing="false"
+              onAction="#createAccount"
+              text="Create Account" />
+
+      <Button fx:id="btnClear"
+              layoutX="405.0"
+              layoutY="114.0"
+              mnemonicParsing="false"
+              onAction="#clear"
+              text="Clear" />
+
+      <Button fx:id="btnBack"
+              layoutX="406.0"
+              layoutY="173.0"
+              mnemonicParsing="false"
+              onAction="#back"
+              text="Back" />
+
+   </children>
+
+</AnchorPane>

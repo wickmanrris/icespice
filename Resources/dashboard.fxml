@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label layoutX="33.0" layoutY="45.0" prefHeight="18.0" prefWidth="237.0" text="Banking System Dashboard" />
+      <Button id="btnOpenAccount" fx:id="btnOpenAccount" layoutX="14.0" layoutY="94.0" mnemonicParsing="false" text="Open Account" />
+      <Button id="btnBalance" fx:id="btnCheckBalance" layoutX="14.0" layoutY="152.0" mnemonicParsing="false" text="Check Balance " />
+      <Button id="btnExit" fx:id="btnExit" layoutX="14.0" layoutY="215.0" mnemonicParsing="false" text="Exit " />
+      <Button id="btnManage" fx:id="btnManageCustomer" layoutX="274.0" layoutY="152.0" mnemonicParsing="false" text="Manage Customers" />
+      <Button id="btnHistory" fx:id="btnTransactionHistory" layoutX="137.0" layoutY="152.0" mnemonicParsing="false" text="Transaction History" />
+      <Button id="btnDeposit" fx:id="btnDepositFunds" layoutX="137.0" layoutY="94.0" mnemonicParsing="false" text="Deposit Funds " />
+      <Button id="btnWithdraw" fx:id="btnWithdrawFunds" layoutX="271.0" layoutY="94.0" mnemonicParsing="false" text="Withdraw Funds " />
+   </children>
+</AnchorPane>
